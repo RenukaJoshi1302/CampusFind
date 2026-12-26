@@ -1,0 +1,23 @@
+
+# React frontend
+frontend/node_modules/
+frontend/dist/
+
+# .NET generated files
+LostFoundApi/bin/
+LostFoundApi/obj/
+
+# Visual Studio
+.vs/
+.vscode/
+
+# Local database and user-uploaded data
+LostFoundApi/lostfound.db
+LostFoundApi/lostfound.db-shm
+LostFoundApi/lostfound.db-wal
+LostFoundApi/wwwroot/uploads/
+
+# Environment and secret files
+.env
+.env.*
+!.env.example
